@@ -1,0 +1,4 @@
+#!/bin/sh
+cd /opt/tki/site
+export NODE_ENV=production
+exec chpst -u tki:tki /usr/bin/npm start 2>&1

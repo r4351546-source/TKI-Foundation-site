@@ -1,0 +1,4 @@
+export const projects = [
+ { slug:'tklibcxx', name:'TKlibcxx', category:'Бібліотека C++', status:'У розробці', repo:'TKlibcxx', url:'https://github.com/r4351546-source/TKlibcxx', summary:'C++ Standard Library для експериментальних операційних систем.', description:'Проєкт екосистеми TKI, спрямований на створення C++ standard library для експериментальних операційних систем. Репозиторій містить заголовки та CMake-конфігурацію.' },
+ { slug:'tk-language', name:'TK-Language', category:'Мова програмування', status:'У розробці', repo:'TK-languague', url:'https://github.com/r4351546-source/TK-languague', summary:'Експериментальна низькорівнева мова програмування; компілятор створюється на C++.', description:'Експериментальна низькорівнева мова програмування. Репозиторій містить компоненти lexer, parser, semantic, IR та compiler; розробка триває.' }
+];
