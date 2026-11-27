@@ -39,3 +39,13 @@ body{background:radial-gradient(ellipse at 50% -18%,#24252b 0,transparent 46%),v
 @media(prefers-reduced-transparency:reduce){.nav-wrap,.nav-links.open,.footer,.data-panel,.admin-box{backdrop-filter:none;-webkit-backdrop-filter:none;background:#111216}}
 .login-link{color:#b6b5b1;letter-spacing:.12em;text-transform:uppercase;transition:color .2s}
 .login-link:hover{color:#fff}
+.syntax-note{padding:14px 16px;border:1px solid #ffffff20;border-radius:12px;background:#ffffff06;font-size:13px}
+.syntax-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:24px}
+.syntax-card{position:relative;min-width:0;padding:20px;border:1px solid #ffffff1b;border-radius:16px;background:linear-gradient(145deg,#ffffff09,#ffffff03);box-shadow:0 12px 36px #0002}
+.syntax-card:last-child{grid-column:1/-1}
+.syntax-card h3{margin:0 0 14px;padding-right:36px;font:italic 25px/1.2 var(--serif)}
+.syntax-index{position:absolute;right:18px;top:19px;color:#77767b;font:italic 14px var(--serif)}
+.syntax-card p{margin:14px 0 0;font-size:12px;line-height:1.65}
+.syntax-card .syntax-code{overflow:auto;margin:0;padding:15px;border:1px solid #ffffff14;border-radius:10px;background:#08090bd9;color:#deddd9;font:12px/1.65 ui-monospace,SFMono-Regular,Menlo,monospace;tab-size:4;white-space:pre}
+.tok-comment{color:#8f8e92;font-style:italic}.tok-keyword{color:#f0efed;font-weight:700}.tok-string{color:#c7c5c1}.tok-number{color:#bab8bd}.tok-operator{color:#aaa8ae}.tok-plain{color:#deddd9}
+@media(max-width:600px){.syntax-grid{grid-template-columns:1fr}.syntax-card:last-child{grid-column:auto}.syntax-card{padding:16px}.syntax-card .syntax-code{font-size:11px;padding:13px}}
